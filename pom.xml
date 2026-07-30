@@ -4,7 +4,7 @@
   <artifactId>SeleniumFeaturesPractice</artifactId>
   <version>0.0.1-SNAPSHOT</version>
   <dependencies>
-  <!-- Source: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java -->
+  	<!-- Source: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java -->
 	<dependency>
 	    <groupId>org.seleniumhq.selenium</groupId>
 	    <artifactId>selenium-java</artifactId>
@@ -12,36 +12,57 @@
 	    <scope>compile</scope>
 	</dependency>
 	<!-- Source: https://mvnrepository.com/artifact/org.testng/testng -->
-		<dependency>
+	<dependency>
 		    <groupId>org.testng</groupId>
 		    <artifactId>testng</artifactId>
 		    <version>7.12.0</version>
 		    <scope>test</scope>
 	</dependency>
 	<!-- Source: https://mvnrepository.com/artifact/com.github.github/site-maven-plugin -->
-		<dependency>
+	<dependency>
 		    <groupId>com.github.github</groupId>
 		    <artifactId>site-maven-plugin</artifactId>
 		    <version>0.12</version>
 		    <scope>compile</scope>
-		</dependency>
+	</dependency>
 	    
-	    <!-- Source: https://mvnrepository.com/artifact/com.aventstack/extentreports -->
-		<dependency>
+	<!-- Source: https://mvnrepository.com/artifact/com.aventstack/extentreports -->
+	<dependency>
 		    <groupId>com.aventstack</groupId>
 		    <artifactId>extentreports</artifactId>
 		    <version>5.1.2</version>
 		    <scope>compile</scope>
-		</dependency>
+	</dependency>
 		
-		<!-- Source: https://mvnrepository.com/artifact/io.github.bonigarcia/webdrivermanager -->
-		<dependency>
+	<!-- Source: https://mvnrepository.com/artifact/io.github.bonigarcia/webdrivermanager -->
+	<dependency>
 		    <groupId>io.github.bonigarcia</groupId>
 		    <artifactId>webdrivermanager</artifactId>
 		    <version>5.8.0</version>
 		    <scope>compile</scope>
-		</dependency>
-	  
+	</dependency>
+
+		
+	<!-- Core Apache POI for Excel (HSSF for .xls, common APIs) -->
+    <dependency>
+		    <groupId>org.apache.poi</groupId>
+		    <artifactId>poi</artifactId>
+		    <version>5.2.5</version>
+	</dependency>
+		
+	<!-- Apache POI for .xlsx files (XSSFWorkbook, XSSFSheet, etc.) -->
+	<dependency>
+		    <groupId>org.apache.poi</groupId>
+		    <artifactId>poi-ooxml</artifactId>
+		    <version>5.2.5</version>
+	</dependency>
+		
+	<!-- Optional: POI OOXML schemas (for advanced Excel features) -->
+	<dependency>
+		    <groupId>org.apache.poi</groupId>
+		    <artifactId>poi-ooxml-schemas</artifactId>
+		    <version>4.1.2</version>
+	</dependency> 
   </dependencies>
   <build>
     <sourceDirectory>src</sourceDirectory>
